@@ -17,6 +17,7 @@ npm run pm2 start ./bin/www -- --name starvision-dev.oicsoft.com -i 2 -l C:/webs
 
 #### ghi chú:
 
+* **KHÔNG** chạy file `deploy-dev.bat` hoặc `deploy-win.bat`!!!
 * bản dev chạy trên port 3001, kết nối tới database `starvision-dev.oic.com`
 * bản prod chạy trên port 3000, database `starvision.oic.com`
 
